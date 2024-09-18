@@ -1,1 +1,1 @@
-**# Contenedores Docker y Kubernete**
+Conocimientos básicos de Big Data y aplicaciones
