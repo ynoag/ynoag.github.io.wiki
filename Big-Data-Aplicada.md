@@ -1,1 +1,0 @@
-## # **Conocimientos básicos de Big Data Aplicada**.
