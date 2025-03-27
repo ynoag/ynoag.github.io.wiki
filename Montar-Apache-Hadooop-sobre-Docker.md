@@ -1,7 +1,13 @@
 # **Pasos **
 1- tener docker desktop instalado 
+***
+
 2- Logearse con su cuenta dentro de docker, si no tiene cuenta crearse una.
+***
+
 3_crear una carpeta llamada hadoop en el Disco local
+***
+
 4- Ejecutar CMD como administrador y entrar al directorio o carpeta creada emn paso 3 hadoop 
     (el repositorio será : https://github.com/big-data-europe/docker-hadoop/)
 5- Clonar el repositorio de github para esto utilizamos comando: git clone https://github.com/big-data-europe/docker-hadoop.git
