@@ -24,3 +24,5 @@
 ***
 12- Imagen de la interfaz de Hadoop en el navegador: ![](https://github.com/ynoag/ynoag.github.io/blob/main/hadoop.png?raw=true)
 ***
+13 - Enlace al video: [Video paso a paso](https://www.youtube.com/watch?v=mrrY6yagZs0)
+***
