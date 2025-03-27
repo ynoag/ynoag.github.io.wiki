@@ -22,4 +22,5 @@
 ***
 11- Acceso al local host por el puerto 9870, poner en el navegador localhost:9870 y nos muestra la interfaz de hadoop
 ***
-12- 
+12- ![](https://github.com/ynoag/ynoag.github.io/blob/main/hadoop.png?raw=true)
+***
