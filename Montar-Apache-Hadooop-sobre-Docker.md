@@ -18,7 +18,7 @@
 ***
 9- Comprobar que todo se instala abrimos el docker desktop y vamos al primer menú de la izq y desplegamos los contenedores 
 ***
-10- ![](C:\Users\Alumno\Downloads\Paq hadoop en los contenedores.png)
+10- ![](https://github.com/ynoag/ynoag.github.io/blob/main/Paq hadoop en los contenedores.png?raw=true)
 ***
 11- Acceso al local host por el puerto 9870, poner en el navegador localhost:9870 y nos muestra la interfaz de hadoop
 ***
