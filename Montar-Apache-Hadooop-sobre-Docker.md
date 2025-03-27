@@ -18,9 +18,9 @@
 ***
 9- Comprobar que todo se instala abrimos el docker desktop y vamos al primer menú de la izq y desplegamos los contenedores 
 ***
-10- ![](https://github.com/ynoag/ynoag.github.io/blob/main/docker_hadoop.png?raw=true)
+10- Imagen de los contendores de docker asociados a haddop:  ![](https://github.com/ynoag/ynoag.github.io/blob/main/docker_hadoop.png?raw=true)
 ***
 11- Acceso al local host por el puerto 9870, poner en el navegador localhost:9870 y nos muestra la interfaz de hadoop
 ***
-12- ![](https://github.com/ynoag/ynoag.github.io/blob/main/hadoop.png?raw=true)
+12- Imagen de la interfaz de Hadoop en el navegador: ![](https://github.com/ynoag/ynoag.github.io/blob/main/hadoop.png?raw=true)
 ***
