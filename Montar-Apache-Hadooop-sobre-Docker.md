@@ -7,10 +7,18 @@
 ***
 4- Ejecutar CMD como administrador y entrar al directorio o carpeta creada emn paso 3 hadoop 
     (el repositorio será : https://github.com/big-data-europe/docker-hadoop/)
+***
 5- Clonar el repositorio de github para esto utilizamos comando: git clone https://github.com/big-data-europe/docker-hadoop.git
+***
 6- veremos que se copian los archivos en una carpeta llamada docker-hadoop
+***
 7- Accedemos al directorio en el cmd para estar en la carpeta docker-hadoop
+***
 8- Ejecutamos el comando: docker-compose up -d     para que se despliegue todo en segundo plano y poder seguir trabajando en la consola
+***
 9- Comprobar que todo se instala abrimos el docker desktop y vamos al primer menú de la izq y desplegamos los contenedores 
+***
 10- ![](C:\Users\Alumno\Downloads\Paq hadoop en los contenedores.png)
+***
 11- Acceso al local host por el puerto 9870, poner en el navegador localhost:9870 y nos muestra la interfaz de hadoop
+***
